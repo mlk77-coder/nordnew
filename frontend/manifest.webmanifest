@@ -1,0 +1,23 @@
+{
+  "name": "NordSafe EHS",
+  "short_name": "NordSafe EHS",
+  "description": "NordSafe EHS Safety Management System",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101E33",
+  "theme_color": "#1BB489",
+  "icons": [
+    {
+      "src": "/logo 192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/logo 512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

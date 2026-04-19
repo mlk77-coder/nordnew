@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.nordsafe_ehs.twa",
+      "sha256_cert_fingerprints": [
+        "70:F3:6C:65:D5:41:76:5D:E5:F7:EE:5A:61:08:77:B4:ED:CC:B1:E9:D0:A0:A5:76:2C:41:49:09:9A:17:38:DA",
+        "AC:69:13:6E:9D:E5:5B:F3:C5:55:0E:C2:A9:A2:12:C8:F9:6F:8C:43:52:A4:FD:BF:AD:0D:60:0E:6D:E7:70:65"
+      ]
+    }
+  }
+]
